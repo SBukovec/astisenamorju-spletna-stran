@@ -56,6 +56,11 @@ window.VSEBINA = {
       "naslov": "Zapuščena generacija",
       "opis": "ASTIŠENAMORJU - Zapuščena generacija",
       "link": "assets/glasba/skladba-fdb927ef5a854622abca4b5b22cebe07.mp3"
+    },
+    {
+      "naslov": "Magija",
+      "opis": "ASTIŠENAMORJU - Magija",
+      "link": "assets/glasba/skladba-d2575665536d46718d20a2d040cdfff0.mp3"
     }
   ],
   "musicNote": "",
