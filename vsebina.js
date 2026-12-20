@@ -37,7 +37,7 @@ window.VSEBINA = {
   "scrollTekst": "Pomakni se navzdol ↓",
   "storyIndex": "01 / Kdo smo",
   "storyTitle": "Ime je vprašanje. Glasba je odgovor.",
-  "zgodba1": "Člani: Šani Kolbezen, vokal, kitara, Silvester Bukovec, vokal, kitara, mandolina, Tomaž Polak, vokal, bas ter Matej Palka, vokal, bobni.",
+  "zgodba1": "Člani: Šani Kolbezen, vokal, kitara, Silvester Bukovec, vokal, kitara, mandolina, lap steel, Tomaž Polak, vokal, bas ter Matej Palka, vokal, bobni.",
   "zgodba2": "Igramo izključno avtorske skladbe — akustični pop in rock z nekaj country prahu na čevljih. V ospredju so zgodbe, besede in ljudje, ki radi igrajo skupaj.",
   "storySlika": "assets/skupina-rdeca.jpg",
   "storySlikaAlt": "Člani skupine ASTIŠENAMORJU po nastopu",
@@ -61,6 +61,11 @@ window.VSEBINA = {
       "naslov": "Magija",
       "opis": "ASTIŠENAMORJU - Magija",
       "link": "assets/glasba/skladba-d2575665536d46718d20a2d040cdfff0.mp3"
+    },
+    {
+      "naslov": "Rekla je pel' me domov",
+      "opis": "ASTIŠENAMORJU - Rekla je pel' me domov",
+      "link": "assets/glasba/skladba-e641e70cb65b46018e507c16efbc29a7.mp3"
     }
   ],
   "musicNote": "",
